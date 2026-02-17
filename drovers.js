@@ -6,8 +6,8 @@ const hireDrovers = (herdSize) => {
     const numberNeeded = herdSize / 10
 
     for (let counter = 0; counter < numberNeeded; counter++) {
-        const randomHerderId = Math.floor(Math.random() * allDrovers.length)
-        drovers.push(allDrovers[randomHerderId])
+        const randomHerderIndex = Math.floor(Math.random() * allDrovers.length)
+        drovers.push(allDrovers[randomHerderIndex])
     }
 return drovers
 }
